@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/playfair-display": "^5.2.0",
     "vue": "^3.5.0"
   },
   "devDependencies": {

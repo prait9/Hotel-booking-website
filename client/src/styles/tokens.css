@@ -1,0 +1,51 @@
+/* Design tokens from the Figma file "Hotelli veebiplatvorm" (Komponendid page). */
+:root {
+  /* Colour */
+  --color-bg-sky: #0b1426;
+  --color-bg-forest: #0f2a1d;
+  --color-bg-forest-deep: #0a1d14;
+  --color-bg-surface: #163726;
+  --color-bg-glass: #0b1426b8;
+  --color-bg-nav: #0b14269e;
+  --color-bg-scrim: #0b142673;
+  --color-border-subtle: #f4f1ea1f;
+  --color-border-strong: #f4f1ea52;
+  --color-border-accent: #f5b84a;
+  --color-text-primary: #f4f1ea;
+  --color-text-secondary: #cfcbc0;
+  --color-text-muted: #9a9c94;
+  --color-text-accent: #f5b84a;
+  --color-text-on-accent: #0b1426;
+  --color-accent-default: #f5b84a;
+  --color-accent-hover: #f9cb74;
+
+  /* Spacing */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-56: 56px;
+  --space-80: 80px;
+
+  /* Layout: 80 px side margins as in the 1440 px design; on wider screens
+     the content stays 1280 px wide and centred. */
+  --page-gutter: max(var(--space-80), calc((100% - 1280px) / 2));
+
+  /* Radius */
+  --radius-md: 12px;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Effects */
+  --shadow-soft: 0 2px 6px 0 #03080f33, 0 8px 24px 0 #03080f59;
+  --glow-gold-soft: 0 8px 24px 0 #03080f59, 0 0 40px 0 #f5b84a38;
+  --glow-gold: drop-shadow(0 0 4px #f5b84a73) drop-shadow(0 0 14px #f5b84a80);
+  --blur-glass: blur(12px);
+}

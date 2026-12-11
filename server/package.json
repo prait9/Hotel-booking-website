@@ -4,9 +4,13 @@
   "private": true,
   "type": "module",
   "main": "src/index.js",
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "db:reset": "node src/scripts/reset-db.js"
   },
   "dependencies": {
     "express": "^5.1.0"
